@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';style-src 'unsafe-inline'">
+<title>The colour minimum · Worked examples</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;max-width:960px;background:#f7f4ec;color:#19382f;font:17px/1.55 "Segoe UI",system-ui,sans-serif;padding:5vw 4vw}h1{font:normal clamp(36px,6vw,70px)/1.09 Georgia,serif;letter-spacing:-.035em;margin:18px 0}h2{font:normal 30px/1.2 Georgia,serif;margin:24px 0 8px}p{margin:.5em 0 1.1em}.label{font:700 12px/1.65 ui-monospace,monospace;letter-spacing:.12em;color:#126352}details{border-top:1px solid #95ac9c;padding:20px 0}summary{cursor:pointer;font-weight:650}section{background:#fffefa;padding:4%;margin:16px 0 8px;border-radius:10px}.cards{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(190px,1fr))}.quote{border-left:4px solid #c0c7bd;padding-left:15px;font-size:15px}.win{border-color:#008363}.hold{border-color:#af5a19}.quote b{font-size:21px;display:block;line-height:1.6}a{color:#086455;text-underline-offset:3px}small,footer{font-size:14px}footer{border-top:1px solid #95ac9c;padding-top:20px}code{overflow-wrap:anywhere}summary:focus-visible{outline:3px solid #a0521f}
+</style>
+<main>
+<div class="label">PROCUREMENT / CHINA &nbsp; · &nbsp; FICTIONAL QUOTES</div>
+<h1>The colour minimum</h1>
+<p>A sleeve holds 12 clips of one colour. Maple charges ¥8.40 per sleeve with a minimum of 48 clips <b>per colour</b>. Willow charges ¥12.00 with a minimum of 48 <b>across colours</b>. Which costs less?</p>
+<p lang="zh-CN">每袋 12 个，同一袋不混色。单价便宜，整单就一定便宜吗？</p>
+<details open><summary>01 &nbsp; 36 red + 12 blue &nbsp; · &nbsp; allow 48 extra</summary>
+<section><div class="label">BEST AMONG CLARIFIED QUOTES</div>
+<h2>Willow costs ¥19.20 less</h2>
+<p>Maple would supply twice as many clips as requested.</p>
+<div class="cards"><div class="quote "><a href="cards/maple.md">MAPLE</a><b>¥67.20</b>48 red · 48 blue<br>48 extra · eligible</div><div class="quote win"><a href="cards/willow.md">WILLOW</a><b>¥48.00</b>36 red · 12 blue<br>0 extra · eligible</div><div class="quote hold"><a href="cards/reed.md">REED</a><b>Ask first</b>Minimum scope missing<br>Excluded from ranking</div></div>
+<p><small>Reed, hypothetical only. Per colour ¥57.60 (eligible), pooled ¥28.80 (eligible).</small></p></section></details>
+<details><summary>02 &nbsp; 48 red + 48 blue &nbsp; · &nbsp; allow 0 extra</summary>
+<section><div class="label">BEST AMONG CLARIFIED QUOTES</div>
+<h2>Maple costs ¥28.80 less</h2>
+<p>Both colours meet the minimum. The lower sleeve price wins.</p>
+<div class="cards"><div class="quote win"><a href="cards/maple.md">MAPLE</a><b>¥67.20</b>48 red · 48 blue<br>0 extra · eligible</div><div class="quote "><a href="cards/willow.md">WILLOW</a><b>¥96.00</b>48 red · 48 blue<br>0 extra · eligible</div><div class="quote hold"><a href="cards/reed.md">REED</a><b>Ask first</b>Minimum scope missing<br>Excluded from ranking</div></div>
+<p><small>Reed, hypothetical only. Per colour ¥57.60 (eligible), pooled ¥57.60 (eligible).</small></p></section></details>
+<details><summary>03 &nbsp; 13 red + 35 blue &nbsp; · &nbsp; allow 0 extra</summary>
+<section><div class="label">BEST AMONG CLARIFIED QUOTES</div>
+<h2>Neither meets the cap</h2>
+<p>The pieces total 48, but the two colours require separate sleeves.</p>
+<div class="cards"><div class="quote "><a href="cards/maple.md">MAPLE</a><b>¥67.20</b>48 red · 48 blue<br>48 extra · over-cap</div><div class="quote "><a href="cards/willow.md">WILLOW</a><b>¥60.00</b>24 red · 36 blue<br>12 extra · over-cap</div><div class="quote hold"><a href="cards/reed.md">REED</a><b>Ask first</b>Minimum scope missing<br>Excluded from ranking</div></div>
+<p><small>Reed, hypothetical only. Per colour ¥57.60 (over-cap), pooled ¥36.00 (over-cap).</small></p></section></details>
+<footer><b>One question for Reed</b>
+<p lang="zh-CN">请确认48个起订是每色各48个，还是红蓝两色合计48个即可？</p>
+<p>Does the 48-piece minimum apply separately to each colour, or can red and blue count together?</p>
+<p><a href="proof/policy.verify.json">policy receipt check</a> · <a href="proof/maple.verify.json">maple receipt check</a> · <a href="proof/willow.verify.json">willow receipt check</a> · <a href="proof/reed.verify.json">reed receipt check</a> · <a href="README.md">Replay guide</a></p>
+Archived examples from <a href="proof/scenarios.json">three local runs of the calculator</a>. The receipts verify queries. Calculations are checked separately. All prices are in CNY for goods only. AI-assisted exercise with synthetic data. Apache-2.0.</footer></main></html>

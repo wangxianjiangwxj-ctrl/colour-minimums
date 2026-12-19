@@ -1,0 +1,212 @@
+{
+  "sources": [
+    {
+      "id": "policy",
+      "query": "\"pooled shortfall\"",
+      "objectId": "sha256-62511d944e5697517421b4864a85ef62da73140d44ff01eca5366aa9db7761f7",
+      "receiptId": "qr_0d1d212da5a940a685998a58"
+    },
+    {
+      "id": "maple",
+      "query": "\"each requested colour\"",
+      "objectId": "sha256-1961d60020da49991af24727f9ebd6e3da53df4480f71a1c8e673913ca19b832",
+      "receiptId": "qr_162745d473444c79bac50622"
+    },
+    {
+      "id": "willow",
+      "query": "\"mixed colours\"",
+      "objectId": "sha256-19a5e601eca10988c65b03173c7e8b037d746b3188c5536ec697776695bd4f5b",
+      "receiptId": "qr_20118671f5494c418d9fe515"
+    },
+    {
+      "id": "reed",
+      "query": "\"written clarification\"",
+      "objectId": "sha256-662e17b498738f7e14bb5dbb00889d2a96f55a5d9bfe1ed1883b334970e9a82e",
+      "receiptId": "qr_364380b09b964dd3bc615acd"
+    }
+  ],
+  "baseline": [
+    {
+      "quantities": [
+        36,
+        12
+      ],
+      "cap": 48,
+      "plans": [
+        {
+          "id": "maple",
+          "status": "eligible",
+          "pieces": [
+            48,
+            48
+          ],
+          "spare": 48,
+          "fen": 6720
+        },
+        {
+          "id": "willow",
+          "status": "eligible",
+          "pieces": [
+            36,
+            12
+          ],
+          "spare": 0,
+          "fen": 4800
+        },
+        {
+          "id": "reed",
+          "status": "clarify"
+        }
+      ],
+      "best": [
+        "willow"
+      ],
+      "sensitivity": [
+        {
+          "id": "reed",
+          "ifEach": {
+            "id": "reed",
+            "status": "eligible",
+            "pieces": [
+              48,
+              48
+            ],
+            "spare": 48,
+            "fen": 5760
+          },
+          "ifPooled": {
+            "id": "reed",
+            "status": "eligible",
+            "pieces": [
+              36,
+              12
+            ],
+            "spare": 0,
+            "fen": 2880
+          }
+        }
+      ]
+    },
+    {
+      "quantities": [
+        48,
+        48
+      ],
+      "cap": 0,
+      "plans": [
+        {
+          "id": "maple",
+          "status": "eligible",
+          "pieces": [
+            48,
+            48
+          ],
+          "spare": 0,
+          "fen": 6720
+        },
+        {
+          "id": "willow",
+          "status": "eligible",
+          "pieces": [
+            48,
+            48
+          ],
+          "spare": 0,
+          "fen": 9600
+        },
+        {
+          "id": "reed",
+          "status": "clarify"
+        }
+      ],
+      "best": [
+        "maple"
+      ],
+      "sensitivity": [
+        {
+          "id": "reed",
+          "ifEach": {
+            "id": "reed",
+            "status": "eligible",
+            "pieces": [
+              48,
+              48
+            ],
+            "spare": 0,
+            "fen": 5760
+          },
+          "ifPooled": {
+            "id": "reed",
+            "status": "eligible",
+            "pieces": [
+              48,
+              48
+            ],
+            "spare": 0,
+            "fen": 5760
+          }
+        }
+      ]
+    },
+    {
+      "quantities": [
+        13,
+        35
+      ],
+      "cap": 0,
+      "plans": [
+        {
+          "id": "maple",
+          "status": "over-cap",
+          "pieces": [
+            48,
+            48
+          ],
+          "spare": 48,
+          "fen": 6720
+        },
+        {
+          "id": "willow",
+          "status": "over-cap",
+          "pieces": [
+            24,
+            36
+          ],
+          "spare": 12,
+          "fen": 6000
+        },
+        {
+          "id": "reed",
+          "status": "clarify"
+        }
+      ],
+      "best": [],
+      "sensitivity": [
+        {
+          "id": "reed",
+          "ifEach": {
+            "id": "reed",
+            "status": "over-cap",
+            "pieces": [
+              48,
+              48
+            ],
+            "spare": 48,
+            "fen": 5760
+          },
+          "ifPooled": {
+            "id": "reed",
+            "status": "over-cap",
+            "pieces": [
+              24,
+              36
+            ],
+            "spare": 12,
+            "fen": 3600
+          }
+        }
+      ]
+    }
+  ],
+  "question": "请确认48个起订是每色各48个，还是红蓝两色合计48个即可？"
+}
